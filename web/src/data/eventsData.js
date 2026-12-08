@@ -1,6 +1,58 @@
 // Auto-generated comprehensive events dataset for React components
 export const eventsData = [
-
+  {
+    "slug": "yuvaneta26",
+    "title": "Yuvaneta'26",
+    "file": "Event - Yuvaneta'26.html",
+    "originalFile": "Event - Yuvaneta'26.html",
+    "date": "05/10/2026",
+    "subtitleDate": "5 October 2026",
+    "image": "/assets/images/Events/Yuvaneta'26/2.jpg",
+    "poster": "/assets/images/Events/Yuvaneta'26/poster.jpeg",
+    "mediaType": "image",
+    "categories": [
+      "cat-12"
+    ],
+    "breadcrumb": "Yuvaneta'26",
+    "paragraphs": [
+      "The investiture ceremony of Yi YUVA REC, YUVANETA ’26, was held on October 5, 2026. The ceremony began with a prayer song, followed by the welcome address delivered by the emcees, setting the tone for the proceedings. The Nodal Officer, Dr. Jobin Christ MC then addressed the gathering, offering his valuable perspectives and words of encouragement. Past YUVA member Ms. Srinidhi D shared insights from her journey, presented the annual report, highlighted the club’s progress and introduced the YUVA Chair, Andrew Jenitton X. The Council of 2026-2027 was then installed by Andrew Jenitton X. Following this, the YUVA Co-chair, Ritesh Sivakumar was introduced and he proceeded to install the Board of 2026-2027. The year plan was shared by Andrew Jenitton X, who outlined the key goals and initiatives for the tenure. The event was graced by Yi Chennai Co-chair, Mrs. Suprabha Hosmane, whose inspiring address encouraged the team towards continued growth and collective excellence. Adding to the spirit of the occasion, Yi Chapter Chair, Mr. Tobin Jose, engaged with the council and board members through a thoughtful interaction. Words of sincere gratitude were expressed by Ritesh Sivakumar. The ceremony concluded on a dignified note with the National Anthem."
+    ],
+    "meta": [
+      {
+        "label": "Date",
+        "value": "05-10-2026",
+        "icon": "/assets/images/icon/icon-7.png"
+      },
+      {
+        "label": "Time",
+        "value": "03:00 PM - 05:00 PM",
+        "icon": "/assets/images/icon/icon-9.png"
+      },
+      {
+        "label": "Venue",
+        "value": "Main Seminar Hall",
+        "icon": "/assets/images/icon/icon-8.png"
+      }
+    ],
+    "gallery": [
+      "/assets/images/Events/Yuvaneta'26/1.JPG",
+      "/assets/images/Events/Yuvaneta'26/2.JPG",
+      "/assets/images/Events/Yuvaneta'26/3.JPG",
+      "/assets/images/Events/Yuvaneta'26/4.JPG",
+      "/assets/images/Events/Yuvaneta'26/5.JPG",
+      "/assets/images/Events/Yuvaneta'26/6.JPG",
+      "/assets/images/Events/Yuvaneta'26/7.JPG",
+      "/assets/images/Events/Yuvaneta'26/8.JPG",
+      "/assets/images/Events/Yuvaneta'26/9.JPG",
+      "/assets/images/Events/Yuvaneta'26/10.JPG",
+      "/assets/images/Events/Yuvaneta'26/11.JPG",
+      "/assets/images/Events/Yuvaneta'26/12.JPG"
+    ],
+    "prevPostTitle": "Teestories 1.0",
+    "nextPostTitle": "Smash 4.0",
+    "prevSlug": "teestories10",
+    "nextSlug": "smash-40"
+  },
   {
     "slug": "smash-40",
     "title": "Smash 4.0",
@@ -46,9 +98,9 @@ export const eventsData = [
       "/assets/images/Events/Smash 4.0/7.png",
       "/assets/images/Events/Smash 4.0/8.png"
     ],
-    "prevPostTitle": "Teestories 1.0",
+    "prevPostTitle": "Yuvaneta'26",
     "nextPostTitle": "Empower - Ed",
-    "prevSlug": "teestories10",
+    "prevSlug": "yuvaneta26",
     "nextSlug": "empower-ed"
   },
   {
@@ -308,7 +360,7 @@ export const eventsData = [
     "poster": "/assets/images/Events/Yuvaneta'25/Poster.jpeg",
     "mediaType": "image",
     "categories": [
-      "cat-5"
+      "cat-12"
     ],
     "breadcrumb": "Yuvaneta'25",
     "paragraphs": [
@@ -645,7 +697,7 @@ export const eventsData = [
     "originalFile": "Event - Timeless Treasures.html",
     "date": "01/05/2025",
     "subtitleDate": "1st May 2025",
-    "image": "/assets/images/Events/Timeless Treasures/1.png",
+    "image": "/assets/images/Events/Timeless Treasures/1.jpg",
     "poster": "/assets/images/Events/Timeless Treasures/Portfolio.jpg",
     "mediaType": "image",
     "categories": [
@@ -674,14 +726,14 @@ export const eventsData = [
       }
     ],
     "gallery": [
-      "/assets/images/Events/Timeless Treasures/1.png",
-      "/assets/images/Events/Timeless Treasures/2.png",
-      "/assets/images/Events/Timeless Treasures/3.png",
-      "/assets/images/Events/Timeless Treasures/4.png",
-      "/assets/images/Events/Timeless Treasures/5.png",
-      "/assets/images/Events/Timeless Treasures/6.png",
-      "/assets/images/Events/Timeless Treasures/7.png",
-      "/assets/images/Events/Timeless Treasures/8.png"
+      "/assets/images/Events/Timeless Treasures/1.jpg",
+      "/assets/images/Events/Timeless Treasures/2.jpg",
+      "/assets/images/Events/Timeless Treasures/3.jpg",
+      "/assets/images/Events/Timeless Treasures/4.jpg",
+      "/assets/images/Events/Timeless Treasures/5.jpg",
+      "/assets/images/Events/Timeless Treasures/6.jpg",
+      "/assets/images/Events/Timeless Treasures/7.jpg",
+      "/assets/images/Events/Timeless Treasures/8.jpg"
     ],
     "prevPostTitle": "Her Rhythm Within",
     "nextPostTitle": "E Cycle",
@@ -1191,8 +1243,8 @@ export const eventsData = [
     "originalFile": "Event-Eco Fest.html",
     "date": "24/09/2024",
     "subtitleDate": "24th September 2024",
-    "image": "/assets/images/Events/ Eco Fest/DSC07726.jpg",
-    "poster": "/assets/images/Events/ Eco Fest/Eco fest poster.jpeg",
+    "image": "/assets/images/Events/Eco Fest/DSC07726.jpg",
+    "poster": "/assets/images/Events/Eco Fest/Eco fest poster.jpeg",
     "mediaType": "image",
     "categories": [
       "cat-3"
@@ -1219,17 +1271,17 @@ export const eventsData = [
       }
     ],
     "gallery": [
-      "/assets/images/Events/ Eco Fest/DSC07726.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07795.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07798.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07865.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07872.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07878.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07918.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07967.jpg",
-      "/assets/images/Events/ Eco Fest/DSC07654.jpg",
-      "/assets/images/Events/ Eco Fest/DSC08020.jpg",
-      "/assets/images/Events/ Eco Fest/DSC08113.jpg"
+      "/assets/images/Events/Eco Fest/DSC07726.jpg",
+      "/assets/images/Events/Eco Fest/DSC07795.jpg",
+      "/assets/images/Events/Eco Fest/DSC07798.jpg",
+      "/assets/images/Events/Eco Fest/DSC07865.jpg",
+      "/assets/images/Events/Eco Fest/DSC07872.jpg",
+      "/assets/images/Events/Eco Fest/DSC07878.jpg",
+      "/assets/images/Events/Eco Fest/DSC07918.jpg",
+      "/assets/images/Events/Eco Fest/DSC07967.jpg",
+      "/assets/images/Events/Eco Fest/DSC07654.jpg",
+      "/assets/images/Events/Eco Fest/DSC08020.jpg",
+      "/assets/images/Events/Eco Fest/DSC08113.jpg"
     ],
     "prevPostTitle": "Yuvaneta'24",
     "nextPostTitle": "Chennai Got talented 5.0",
@@ -2036,7 +2088,7 @@ export const eventsData = [
     "originalFile": "Event - Akshaya Patra3.0.html",
     "date": "05/11/2023",
     "subtitleDate": "5 November 2023",
-    "image": "/assets/images/Events/Akshayapatra3.0/1.jpg",
+    "video": "/assets/images/portfolio/AP3.mp4",
     "poster": "/assets/images/team/tr12.jpg",
     "mediaType": "video",
     "categories": [
@@ -3469,14 +3521,14 @@ export const eventsData = [
       }
     ],
     "gallery": [
-      "/assets/images/Events/Smash/1.jpg",
-      "/assets/images/Events/Smash/2.jpg",
-      "/assets/images/Events/Smash/3.jpg",
-      "/assets/images/Events/Smash/4.jpg",
-      "/assets/images/Events/Smash/5.jpg",
-      "/assets/images/Events/Smash/6.jpg",
-      "/assets/images/Events/Smash/7.jpg",
-      "/assets/images/Events/Smash/8.jpg"
+      "/assets/images/Events/Smash/1.JPG",
+      "/assets/images/Events/Smash/2.JPG",
+      "/assets/images/Events/Smash/3.JPG",
+      "/assets/images/Events/Smash/4.JPG",
+      "/assets/images/Events/Smash/5.JPG",
+      "/assets/images/Events/Smash/6.JPG",
+      "/assets/images/Events/Smash/7.JPG",
+      "/assets/images/Events/Smash/8.JPG"
     ],
     "prevPostTitle": "Pawsitivity 1.0",
     "nextPostTitle": "CII Dakshin 2022",

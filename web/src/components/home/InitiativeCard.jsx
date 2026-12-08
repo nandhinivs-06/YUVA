@@ -49,6 +49,7 @@ function getCardImage(item) {
 function InitiativeCard({ item, initiativesMode = false }) {
   const to = `/events/${item.slug}`
   const mediaPath = getCardImage(item)
+  const videoPath = item.video ? `/${item.video.replace(/^\/?/, "")}` : mediaPath
   const catClass = (item.categories || []).join(" ")
   const iconCategory = item.categories?.[0] || "cat-12"
   const iconFile = ICON_FILE_BY_CATEGORY[iconCategory] || ICON_FILE_BY_CATEGORY["cat-12"]
@@ -66,8 +67,8 @@ function InitiativeCard({ item, initiativesMode = false }) {
       >
         <div className="img-holder relative w-full aspect-[16/10] overflow-hidden rounded-xl bg-slate-100">
           {item.mediaType === "video" ? (
-            <video autoPlay loop muted playsInline className="w-full h-full object-cover">
-              <source src={mediaPath} type="video/mp4" />
+            <video autoPlay loop muted playsInline preload="auto" className="w-full h-full object-cover">
+              <source src={videoPath} type="video/mp4" />
             </video>
           ) : (
             <img src={mediaPath} alt={item.title} loading="lazy" className="w-full h-full object-cover" />
